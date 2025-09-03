@@ -6,7 +6,7 @@ It includes several key sections to help users learn about the hospital and get 
 ## Live Demo
 
 Check out the live site here:  
-[https://mohdtabish33.github.io/hospital-website/](https://mohdtabish33.github.io/hospital-website/)
+[https://mohdtabish33.github.io/hospital_website/](https://mohdtabish33.github.io/hospital_website/)
 
 ## Features
 
