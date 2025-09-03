@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Appointment - Your Hospital Name</title>
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+    <header>
+        <a href="#" class="logo"><span>U</span>nited<span>M</span>edics</a>
+        <nav class="navbar">
+            <ul>
+                <li><a href="index.html#home">home</a></li>
+                <li><a href="index.html#about">about</a></li>
+                <li><a href="index.html#doctors">doctors</a></li>
+                <li><a href="index.html#reviews">reviews</a></li>
+                <li><a href="appointment.html">Appointment</a></li>
+                <li><a href="index.html#contact">contact</a></li>
+            </ul>
+        </nav>
+        <div class="fas fa-bars"></div>
+    </header>
+
+    <section class="appointment-section">
+        <div class="section-title">
+            <h2>Book an Appointment</h2>
+            <p>Schedule your visit with our experts</p>
+        </div>
+        <form class="appointment-form">
+            <input type="text" name="name" placeholder="Full Name" required />
+            <input type="email" name="email" placeholder="Email Address" required />
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+            <select name="department" required>
+                <option value="" disabled selected>Select Department</option>
+                <option value="cardiology">Cardiology</option>
+                <option value="neurology">Neurology</option>
+                <option value="orthopedics">Orthopedics</option>
+                <option value="pediatrics">Pediatrics</option>
+            </select>
+            <input type="date" name="date" required />
+            <input type="time" name="time" required />
+            <textarea name="message" placeholder="Additional Message (Optional)"></textarea>
+            <button type="submit" class="btn-submit">Book Appointment</button>
+        </form>
+    </section>
+
+    <script src="/script.js"></script>
+</body>
+</html>
